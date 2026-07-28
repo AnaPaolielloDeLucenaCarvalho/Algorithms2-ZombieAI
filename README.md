@@ -1,12 +1,14 @@
 # Zombie Survivor AI
 
+> **Note:** This repository is a personal archive from the original Howest DAE group project repository.
+
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0e1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-Scripting-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-Behavior_Trees-8A2BE2?style=for-the-badge)
 
 **Author:** Ana Paoliello de Lucena Carvalho | **Course:** Algorithms 2 (DAE - Howest)
 
-> **Project Mission:** Develop an autonomous survival agent in a zombie apocalypse environment using Unreal Engine. The agent relies strictly on simulated senses, dynamic memory, and prioritised decision-making to scavenge for loot, manage stats, and utilise algorithmic steering to fight or flee, all without relying on hardcoded waypoints or Tick-based logic.
+**Project Mission:** Develop an autonomous survival agent in a zombie apocalypse environment using Unreal Engine. The agent relies strictly on simulated senses, dynamic memory, and prioritised decision-making to scavenge for loot, manage stats, and utilise algorithmic steering to fight or flee, all without relying on hardcoded waypoints or Tick-based logic.
 
 ---
 
