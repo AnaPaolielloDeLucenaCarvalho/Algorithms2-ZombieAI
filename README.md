@@ -1,6 +1,6 @@
 # Zombie Survivor AI
 
-> **Note:** This repository is a personal archive from the original Howest DAE group project repository.
+> **Note:** This repository is a personal archive from the original Howest DAE project repository.
 
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0e1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-Scripting-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
